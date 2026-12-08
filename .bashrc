@@ -32,6 +32,10 @@ CONFIG_DIR="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
 # Add gpin
 [ -f "$CONFIG_DIR/bash/gpin.sh" ] && source "$CONFIG_DIR/bash/gpin.sh"
 
+# Title command
+#
+# Updates the title in the window pane to whatever
+title() { printf '\033]0;%s\007' "${*:-${PWD##*/}}"; }
 
 # Set default editor
 export VISUAL="nvim"
