@@ -1,4 +1,5 @@
 return {
+
   {
     'nvim-lualine/lualine.nvim',
     cond = not vim.g.vscode,
@@ -13,6 +14,7 @@ return {
       },
     },
   },
+
   {
     'folke/which-key.nvim',
     event = 'VeryLazy',
@@ -40,6 +42,7 @@ return {
       },
     },
   },
+
   {
     'petertriho/nvim-scrollbar',
     cond = not vim.g.vscode,
@@ -59,6 +62,7 @@ return {
       }
     end,
   },
+
   {
     'lukas-reineke/indent-blankline.nvim',
     cond = not vim.g.vscode,
@@ -76,4 +80,6 @@ return {
       }
     end,
   },
+
 }
+

@@ -1,9 +1,11 @@
 return {
+
   {
     'nvim-tree/nvim-web-devicons',
     lazy = true,
     opts = {},
   },
+
   {
     'nvim-tree/nvim-tree.lua',
     cond = not vim.g.vscode,
@@ -20,6 +22,7 @@ return {
       })
     end,
   },
+
   {
     "stevearc/oil.nvim",
     dependencies = { "nvim-tree/nvim-web-devicons" }, -- optional, for icons
@@ -31,4 +34,6 @@ return {
       { "-", "<cmd>Oil<cr>", desc = "Open parent directory" },
     },
   }
+
 }
+

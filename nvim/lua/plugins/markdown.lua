@@ -1,4 +1,5 @@
 return {
+
   {
     'iamcco/markdown-preview.nvim',
     cond = not vim.g.vscode,
@@ -10,6 +11,7 @@ return {
       vim.fn['mkdp#util#install']()
     end,
   },
+
   {
     'yousefhadder/markdown-plus.nvim',
     cond = not vim.g.vscode,
@@ -24,4 +26,6 @@ return {
       })
     end
   },
+
 }
+
