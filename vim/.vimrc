@@ -117,3 +117,4 @@ function! AppendSemicolon()
 endfunction
 " Map macro to <Shift-k>
 map K :call AppendSemicolon()<CR>
+
